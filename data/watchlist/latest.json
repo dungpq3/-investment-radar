@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "20261129T131432Z",
-  "generated_at_utc": "2026-11-29T13:14:32+00:00",
-  "generated_at_ict": "2026-11-29T20:14:32+07:00",
+  "run_id": "20261129T223828Z",
+  "generated_at_utc": "2026-11-29T22:38:28+00:00",
+  "generated_at_ict": "2026-11-30T05:38:28+07:00",
   "status": "OK",
   "policy": {
     "states": [
@@ -70,16 +70,16 @@
       },
       "mfe_snapshot_pct": 42.581,
       "mae_snapshot_pct": 0.0,
-      "last_price": 0.0939,
+      "last_price": 0.0937,
       "last_state": "DORMANT_BASE",
       "last_score": 30.0,
-      "last_seen_run": "20261129T131432Z",
-      "last_seen_at_utc": "2026-11-29T13:14:32+00:00",
-      "last_structure_score": 62.5,
+      "last_seen_run": "20261129T223828Z",
+      "last_seen_at_utc": "2026-11-29T22:38:28+00:00",
+      "last_structure_score": 64.5,
       "last_trigger_score": 12.0,
       "last_opportunity_tier": "BASE",
-      "age_hours": 156.45,
-      "move_since_watch_pct": 21.161
+      "age_hours": 165.85,
+      "move_since_watch_pct": 20.903
     },
     {
       "setup_id": "LISTAUSDT-20261127T1344Z",
@@ -127,16 +127,16 @@
       },
       "mfe_snapshot_pct": 1.294,
       "mae_snapshot_pct": -12.736,
-      "last_price": 0.0939,
+      "last_price": 0.0937,
       "last_state": "DORMANT_BASE",
       "last_score": 30.0,
-      "last_seen_run": "20261129T131432Z",
-      "last_seen_at_utc": "2026-11-29T13:14:32+00:00",
-      "last_structure_score": 62.5,
+      "last_seen_run": "20261129T223828Z",
+      "last_seen_at_utc": "2026-11-29T22:38:28+00:00",
+      "last_structure_score": 64.5,
       "last_trigger_score": 12.0,
       "last_opportunity_tier": "BASE",
-      "age_hours": 47.49,
-      "move_since_watch_pct": -6.567
+      "age_hours": 56.89,
+      "move_since_watch_pct": -6.766
     }
   ]
 }
