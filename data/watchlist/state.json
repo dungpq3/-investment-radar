@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_run": "20261128T164804Z",
+  "updated_run": "20261129T011243Z",
   "items": {
     "AUDIOUSDT-20260927T0152Z": {
       "setup_id": "AUDIOUSDT-20260927T0152Z",
@@ -7122,16 +7122,16 @@
       },
       "mfe_snapshot_pct": 42.581,
       "mae_snapshot_pct": 0.0,
-      "last_price": 0.0877,
+      "last_price": 0.1018,
       "last_state": "DORMANT_BASE",
-      "last_score": 30.0,
-      "last_seen_run": "20261128T073652Z",
-      "last_seen_at_utc": "2026-11-28T07:36:52+00:00",
-      "last_structure_score": 62.5,
-      "last_trigger_score": 12.0,
+      "last_score": 43.0,
+      "last_seen_run": "20261129T011243Z",
+      "last_seen_at_utc": "2026-11-29T01:12:43+00:00",
+      "last_structure_score": 64.5,
+      "last_trigger_score": 33.4,
       "last_opportunity_tier": "BASE",
-      "age_hours": 136.01,
-      "move_since_watch_pct": 13.161
+      "age_hours": 144.42,
+      "move_since_watch_pct": 31.355
     },
     "LISTAUSDT-20261127T1344Z": {
       "setup_id": "LISTAUSDT-20261127T1344Z",
@@ -7177,18 +7177,18 @@
         "50": false,
         "100": false
       },
-      "mfe_snapshot_pct": 0.0,
+      "mfe_snapshot_pct": 1.294,
       "mae_snapshot_pct": -12.736,
-      "last_price": 0.0877,
+      "last_price": 0.1018,
       "last_state": "DORMANT_BASE",
-      "last_score": 30.0,
-      "last_seen_run": "20261128T073652Z",
-      "last_seen_at_utc": "2026-11-28T07:36:52+00:00",
-      "last_structure_score": 62.5,
-      "last_trigger_score": 12.0,
+      "last_score": 43.0,
+      "last_seen_run": "20261129T011243Z",
+      "last_seen_at_utc": "2026-11-29T01:12:43+00:00",
+      "last_structure_score": 64.5,
+      "last_trigger_score": 33.4,
       "last_opportunity_tier": "BASE",
-      "age_hours": 27.05,
-      "move_since_watch_pct": -12.736
+      "age_hours": 35.46,
+      "move_since_watch_pct": 1.294
     }
   }
 }
