@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_run": "20261129T223828Z",
+  "updated_run": "20261130T075928Z",
   "items": {
     "AUDIOUSDT-20260927T0152Z": {
       "setup_id": "AUDIOUSDT-20260927T0152Z",
@@ -7079,7 +7079,7 @@
     "LISTAUSDT-20261123T0047Z": {
       "setup_id": "LISTAUSDT-20261123T0047Z",
       "symbol": "LISTAUSDT",
-      "status": "WATCH_ONLY",
+      "status": "EXPIRED",
       "position_opened": false,
       "paper_only": true,
       "first_seen_run": "20261123T004716Z",
@@ -7130,8 +7130,10 @@
       "last_structure_score": 64.5,
       "last_trigger_score": 12.0,
       "last_opportunity_tier": "BASE",
-      "age_hours": 165.85,
-      "move_since_watch_pct": 20.903
+      "age_hours": 175.2,
+      "move_since_watch_pct": 20.903,
+      "expired_run": "20261130T075928Z",
+      "expired_at_utc": "2026-11-30T07:59:28+00:00"
     },
     "LISTAUSDT-20261127T1344Z": {
       "setup_id": "LISTAUSDT-20261127T1344Z",
@@ -7187,7 +7189,7 @@
       "last_structure_score": 64.5,
       "last_trigger_score": 12.0,
       "last_opportunity_tier": "BASE",
-      "age_hours": 56.89,
+      "age_hours": 66.24,
       "move_since_watch_pct": -6.766
     }
   }
