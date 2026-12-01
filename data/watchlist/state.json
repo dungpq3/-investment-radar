@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_run": "20261130T211723Z",
+  "updated_run": "20261201T155448Z",
   "items": {
     "AUDIOUSDT-20260927T0152Z": {
       "setup_id": "AUDIOUSDT-20260927T0152Z",
@@ -7189,7 +7189,7 @@
       "last_structure_score": 64.5,
       "last_trigger_score": 12.0,
       "last_opportunity_tier": "BASE",
-      "age_hours": 79.54,
+      "age_hours": 98.17,
       "move_since_watch_pct": -6.766
     }
   }
