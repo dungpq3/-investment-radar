@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "20261201T155448Z",
-  "generated_at_utc": "2026-12-01T15:54:48+00:00",
-  "generated_at_ict": "2026-12-01T22:54:48+07:00",
+  "run_id": "20261202T134752Z",
+  "generated_at_utc": "2026-12-02T13:47:52+00:00",
+  "generated_at_ict": "2026-12-02T20:47:52+07:00",
   "status": "OK",
   "policy": {
     "states": [
@@ -20,10 +20,69 @@
     ]
   },
   "note": "Paper watch only; no real position is opened.",
-  "added_this_run": [],
+  "added_this_run": [
+    "SXTUSDT-20261202T1347Z"
+  ],
   "expired_this_run": [],
-  "active_count": 1,
+  "active_count": 2,
   "active": [
+    {
+      "setup_id": "SXTUSDT-20261202T1347Z",
+      "symbol": "SXTUSDT",
+      "status": "WATCH_ONLY",
+      "position_opened": false,
+      "paper_only": true,
+      "first_seen_run": "20261202T134752Z",
+      "first_seen_at_utc": "2026-12-02T13:47:52+00:00",
+      "first_seen_at_ict": "2026-12-02T20:47:52+07:00",
+      "watch_price": 0.00917,
+      "watch_state": "WAKE_UP",
+      "watch_score": 63.0,
+      "watch_grade": "D",
+      "watch_structure_score": 64.6,
+      "watch_trigger_score": 52.1,
+      "watch_opportunity_tier": "WATCH",
+      "watch_confirmed_candles": 2,
+      "watch_volume_ratio_4h": 2.8187022326529245,
+      "watch_ret_12h_pct": 2.4390243902439046,
+      "entry_reference_at_watch": {
+        "method": "20x4h_breakout_retest_atr",
+        "low": 0.0105905,
+        "high": 0.010804071428571429,
+        "mid": 0.010697285714285715,
+        "state": "WAIT_BREAKOUT_RETEST"
+      },
+      "dca_reference_at_watch": {
+        "method": "atr_below_breakout_anchor",
+        "dca1": 0.010312857142857143,
+        "dca2": 0.009885714285714286,
+        "invalidation": 0.009672142857142857
+      },
+      "targets_pct": [
+        20,
+        30,
+        50,
+        100
+      ],
+      "targets_hit": {
+        "20": false,
+        "30": false,
+        "50": false,
+        "100": false
+      },
+      "mfe_snapshot_pct": 0.0,
+      "mae_snapshot_pct": 0.0,
+      "last_price": 0.00917,
+      "last_state": "WAKE_UP",
+      "last_score": 63.0,
+      "last_seen_run": "20261202T134752Z",
+      "last_seen_at_utc": "2026-12-02T13:47:52+00:00",
+      "last_structure_score": 64.6,
+      "last_trigger_score": 52.1,
+      "last_opportunity_tier": "WATCH",
+      "age_hours": 0.0,
+      "move_since_watch_pct": 0.0
+    },
     {
       "setup_id": "LISTAUSDT-20261127T1344Z",
       "symbol": "LISTAUSDT",
@@ -78,7 +137,7 @@
       "last_structure_score": 64.5,
       "last_trigger_score": 12.0,
       "last_opportunity_tier": "BASE",
-      "age_hours": 98.17,
+      "age_hours": 120.05,
       "move_since_watch_pct": -6.766
     }
   ]
