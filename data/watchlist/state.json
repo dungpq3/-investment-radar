@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_run": "20261202T134752Z",
+  "updated_run": "20261203T180242Z",
   "items": {
     "AUDIOUSDT-20260927T0152Z": {
       "setup_id": "AUDIOUSDT-20260927T0152Z",
@@ -7189,7 +7189,7 @@
       "last_structure_score": 64.5,
       "last_trigger_score": 12.0,
       "last_opportunity_tier": "BASE",
-      "age_hours": 120.05,
+      "age_hours": 148.3,
       "move_since_watch_pct": -6.766
     },
     "SXTUSDT-20261202T1347Z": {
@@ -7246,7 +7246,7 @@
       "last_structure_score": 64.6,
       "last_trigger_score": 52.1,
       "last_opportunity_tier": "WATCH",
-      "age_hours": 0.0,
+      "age_hours": 28.25,
       "move_since_watch_pct": 0.0
     }
   }

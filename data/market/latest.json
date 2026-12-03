@@ -1,124 +1,124 @@
 {
   "schema_version": 2,
-  "run_id": "20261202T134811Z",
-  "generated_at_utc": "2026-12-02T13:48:11+00:00",
-  "generated_at_ict": "2026-12-02T20:48:11+07:00",
+  "run_id": "20261203T180303Z",
+  "generated_at_utc": "2026-12-03T18:03:03+00:00",
+  "generated_at_ict": "2026-12-04T01:03:03+07:00",
   "status": "OK",
   "source": {
     "market": "Binance Spot public market data",
     "etf": "Farside Investors"
   },
-  "regime": "MIXED",
+  "regime": "RISK_OFF",
   "macro_overlay": {
     "schema_version": 1,
     "status": "OK",
-    "macro_state": "MACRO_MIXED",
+    "macro_state": "MACRO_HEADWIND",
     "us_real_yield_10y": {
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10",
       "status": "OK",
-      "asof": "2026-11-30",
-      "pct": 2.78,
-      "delta_5sessions_bp": 1.0,
-      "direction": "FLAT"
+      "asof": "2026-12-01",
+      "pct": 2.88,
+      "delta_5sessions_bp": 9.0,
+      "direction": "UP"
     },
     "dxy": {
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=1d&range=1mo",
       "status": "OK",
-      "asof": "2026-12-02",
-      "value": 104.75700378417969,
-      "delta_5sessions_pct": 0.912,
+      "asof": "2026-12-03",
+      "value": 105.07499694824219,
+      "delta_5sessions_pct": 1.355,
       "direction": "UP"
     },
     "policy": "Context-only; does not change crypto regime, target weights or trade signals.",
     "cross_asset_note": "TIPS yields + USD can affect BTC liquidity conditions, not a deterministic inverse correlation; Gold ETF/COT flows are NOT BTC flows."
   },
   "rotation_24h": [
+    "ETH",
     "SOL",
-    "BTC",
-    "ETH"
+    "BTC"
   ],
   "assets": {
     "BTCUSDT": {
       "symbol": "BTCUSDT",
-      "price": 59872.38,
-      "change_4h_pct": -0.2724040538295336,
-      "change_12h_pct": 0.5523288537718996,
-      "change_24h_pct": -1.386,
-      "change_7d_pct": -0.22676828453002118,
-      "quote_volume_24h": 1170282067.5310547,
-      "last_closed_4h_ms": 1796212799999,
+      "price": 52747.32,
+      "change_4h_pct": 4.135114403219453,
+      "change_12h_pct": -7.911069286124839,
+      "change_24h_pct": -11.353,
+      "change_7d_pct": -2.5194014821195765,
+      "quote_volume_24h": 5656179034.440724,
+      "last_closed_4h_ms": 1796313599999,
       "volume_clusters": {
         "method": "14d_1h_quote_volume_profile_proxy",
         "note": "Proxy from Binance 1h traded quote volume; not holder cost basis.",
         "overhead": {
-          "low": 60655.986666666664,
-          "high": 60853.34333333333,
-          "center": 60754.66499999999,
-          "quote_volume": 1156657963.4055488,
-          "distance_pct": 1.4736093671238626
+          "low": 60020.41333333334,
+          "high": 60306.832500000004,
+          "center": 60163.622916666674,
+          "quote_volume": 2044486563.2882328,
+          "distance_pct": 14.060056352942052
         },
         "support": {
-          "low": 59274.49,
-          "high": 59471.846666666665,
-          "center": 59373.168333333335,
-          "quote_volume": 1021447440.8944542,
-          "distance_pct": -0.8337929219895068
+          "low": 51427.83833333333,
+          "high": 51714.2575,
+          "center": 51571.04791666666,
+          "quote_volume": 711313388.1765764,
+          "distance_pct": -2.2300129813862313
         }
       }
     },
     "ETHUSDT": {
       "symbol": "ETHUSDT",
-      "price": 1680.12,
-      "change_4h_pct": 0.25455607685567205,
-      "change_12h_pct": 1.0928633259594145,
-      "change_24h_pct": -1.488,
-      "change_7d_pct": -0.9874353464951691,
-      "quote_volume_24h": 453527336.569607,
-      "last_closed_4h_ms": 1796212799999,
+      "price": 1597.36,
+      "change_4h_pct": 5.864534188427317,
+      "change_12h_pct": -3.156951966482946,
+      "change_24h_pct": -4.16,
+      "change_7d_pct": -2.687501846217466,
+      "quote_volume_24h": 1459187580.810309,
+      "last_closed_4h_ms": 1796313599999,
       "volume_clusters": {
         "method": "14d_1h_quote_volume_profile_proxy",
         "note": "Proxy from Binance 1h traded quote volume; not holder cost basis.",
         "overhead": {
-          "low": 1685.1377083333332,
-          "high": 1691.5349999999999,
-          "center": 1688.3363541666665,
-          "quote_volume": 435671371.818052,
-          "distance_pct": 0.489033769413294
+          "low": 1677.74625,
+          "high": 1685.3518749999998,
+          "center": 1681.5490624999998,
+          "quote_volume": 730565800.234592,
+          "distance_pct": 5.270512752291268
         },
         "support": {
-          "low": 1640.3566666666666,
-          "high": 1646.7539583333332,
-          "center": 1643.5553125,
-          "quote_volume": 566469622.014059,
-          "distance_pct": -2.176314043044547
+          "low": 1533.239375,
+          "high": 1540.845,
+          "center": 1537.0421875000002,
+          "quote_volume": 310532639.175925,
+          "distance_pct": -3.7760938360795193
         }
       }
     },
     "SOLUSDT": {
       "symbol": "SOLUSDT",
-      "price": 72.44,
-      "change_4h_pct": -0.3433594286499142,
-      "change_12h_pct": 0.09656504345427752,
-      "change_24h_pct": -1.308,
-      "change_7d_pct": 4.017793083656196,
-      "quote_volume_24h": 129176677.41379,
-      "last_closed_4h_ms": 1796212799999,
+      "price": 67.87,
+      "change_4h_pct": 6.137071651090342,
+      "change_12h_pct": -4.4185720297377,
+      "change_24h_pct": -5.919,
+      "change_7d_pct": 0.11352348517099653,
+      "quote_volume_24h": 489840292.39686,
+      "last_closed_4h_ms": 1796313599999,
       "volume_clusters": {
         "method": "14d_1h_quote_volume_profile_proxy",
         "note": "Proxy from Binance 1h traded quote volume; not holder cost basis.",
         "overhead": {
-          "low": 73.37625,
-          "high": 73.65979166666666,
-          "center": 73.51802083333334,
-          "quote_volume": 128665803.76280001,
-          "distance_pct": 1.4881568654518729
+          "low": 70.415,
+          "high": 70.75104166666668,
+          "center": 70.58302083333334,
+          "quote_volume": 229461406.8037901,
+          "distance_pct": 3.9973785668680373
         },
         "support": {
-          "low": 70.25729166666667,
-          "high": 70.54083333333334,
-          "center": 70.39906250000001,
-          "quote_volume": 171365731.85441002,
-          "distance_pct": -2.8174178630590574
+          "low": 66.71854166666667,
+          "high": 67.05458333333334,
+          "center": 66.8865625,
+          "quote_volume": 114019926.0012,
+          "distance_pct": -1.4490017680860556
         }
       }
     }
@@ -129,9 +129,9 @@
       "data_age_days": 0,
       "source": "Farside Investors",
       "source_url": "https://farside.co.uk/btc/",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "latest_flow_usdm": 0.0,
-      "five_session_flow_usdm": -1579.9,
+      "five_session_flow_usdm": -936.7,
       "sessions_in_5d_sum": 5
     },
     "ETH": {
@@ -139,9 +139,9 @@
       "data_age_days": 0,
       "source": "Farside Investors",
       "source_url": "https://farside.co.uk/eth/",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "latest_flow_usdm": 0.0,
-      "five_session_flow_usdm": -269.1,
+      "five_session_flow_usdm": -208.8,
       "sessions_in_5d_sum": 5
     },
     "SOL": {
@@ -149,7 +149,7 @@
       "data_age_days": 0,
       "source": "Farside Investors",
       "source_url": "https://farside.co.uk/sol/",
-      "latest_date": "2026-12-02",
+      "latest_date": "2026-12-03",
       "latest_flow_usdm": 0.0,
       "five_session_flow_usdm": -6.3,
       "sessions_in_5d_sum": 5
