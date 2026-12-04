@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "20261203T180242Z",
-  "generated_at_utc": "2026-12-03T18:02:42+00:00",
-  "generated_at_ict": "2026-12-04T01:02:42+07:00",
+  "run_id": "20261204T101324Z",
+  "generated_at_utc": "2026-12-04T10:13:24+00:00",
+  "generated_at_ict": "2026-12-04T17:13:24+07:00",
   "status": "OK",
   "source": {
     "venue": "Binance Spot public market data",
@@ -16,11 +16,11 @@
   },
   "scan": {
     "spot_usdt_universe": 528,
-    "liquid_universe": 143,
+    "liquid_universe": 134,
     "weekly_preselected": 0,
     "fully_evaluated": 0,
     "errors": 0,
-    "duration_seconds": 20.62
+    "duration_seconds": 12.55
   },
   "summary": {
     "EARLY_IGNITION": 0,
