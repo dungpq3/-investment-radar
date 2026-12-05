@@ -450,13 +450,6 @@
     }
   ],
   "daily_locks": {
-    "2026-10-21": {
-      "trade_id": "IDUSDT-20261021T043423Z",
-      "symbol": "IDUSDT",
-      "locked_at_utc": "2026-10-21T04:34:23+00:00",
-      "locked_at_ict": "2026-10-21T11:34:23+07:00",
-      "runner_ups": []
-    },
     "2026-10-28": {
       "closed_trade_id": "IDUSDT-20261021T043423Z"
     },
@@ -481,6 +474,6 @@
       "closed_trade_id": "LISTAUSDT-20261123T004716Z"
     }
   },
-  "updated_run_id": "20261205T073130Z",
-  "updated_at_utc": "2026-12-05T07:31:30+00:00"
+  "updated_run_id": "20261205T170535Z",
+  "updated_at_utc": "2026-12-05T17:05:35+00:00"
 }
