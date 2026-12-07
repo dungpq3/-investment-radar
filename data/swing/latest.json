@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "run_id": "20261206T224438Z",
-  "generated_at_utc": "2026-12-06T22:44:38+00:00",
-  "generated_at_ict": "2026-12-07T05:44:38+07:00",
+  "run_id": "20261207T075336Z",
+  "generated_at_utc": "2026-12-07T07:53:36+00:00",
+  "generated_at_ict": "2026-12-07T14:53:36+07:00",
   "status": "OK",
   "paper_only": true,
   "strategy_version": "gem-swing-paper-v1.0.0",
