@@ -1,17 +1,8 @@
 name: investment-radar
 
 on:
-  schedule:
-    # 03:05, 07:05, 11:05, 15:05, 19:05, 23:05 Asia/Ho_Chi_Minh
-    - cron: "5 0,4,8,12,16,20 * * *"
+  # Scheduled monitoring paused; retain manual research only.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "src/**"
-      - "config/**"
-      - "tests/**"
-      - ".github/workflows/radar.yml"
 
 permissions:
   contents: write
@@ -52,13 +43,6 @@ jobs:
       - name: Build compact BTC ETH SOL market brief
         if: always()
         run: python src/market_brief.py
-
-      - name: Send concise Telegram report
-        if: always()
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python src/send_telegram.py
 
       - name: Persist radar data
         if: always()
